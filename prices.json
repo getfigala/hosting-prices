@@ -1,7 +1,7 @@
 {
  "title": "Hosting prices",
  "page": "https://figala.dev/docs/choose/hosting-prices",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "next": "January 2027",
  "license": "CC-BY-4.0",
  "attribution": "Hosting prices by Figala, https://figala.dev/docs/choose/hosting-prices",
@@ -106,13 +106,13 @@
    "provider": "Fly.io",
    "item": "app",
    "plan": "shared-cpu-1x, 512 MB",
-   "price": 3.83,
+   "price": 4.26,
    "currency": "USD",
    "billing": "metered",
-   "calculation": "$3.69 × 1.038 for Amsterdam",
+   "calculation": "$3.69 × 1.154 for Frankfurt",
    "memory_mb": 512,
    "vcpu": 1,
-   "region": "Amsterdam",
+   "region": "Frankfurt",
    "note": "volumes and IPv4 are extra",
    "sources": [
     {
@@ -121,11 +121,11 @@
     },
     {
      "url": "https://docs.fly.io/about/pricing",
-     "text": "city:`Amsterdam`,country:`Netherlands`,markup:1.038461538"
+     "text": "city:`Frankfurt`,country:`Germany`,markup:1.153846154"
     }
    ],
-   "read": "2026-12-30",
-   "price_eur": 3.61,
+   "read": "2026-12-31",
+   "price_eur": 4.02,
    "price_max_eur": null
   },
   {
@@ -621,18 +621,19 @@
    "id": "railway-postgres",
    "provider": "Railway",
    "item": "postgres",
-   "plan": "Postgres container, 0.5 GB, metered",
-   "price": 5.15,
-   "price_max": 15.15,
+   "plan": "Pro, Postgres container, 0.5 GB, metered",
+   "price": 20,
+   "together_price": 20,
+   "together_price_max": 30.15,
    "currency": "USD",
    "billing": "metered",
-   "calculation": "0.5 GB × $10 + 1 GB × $0.15, plus $20 per vCPU in use",
+   "calculation": "the $20 Pro plan, which includes $20 of usage; the database uses $5.15 to $15.15 of it (0.5 GB × $10 + 1 GB × $0.15, plus $20 per vCPU in use, up to half a vCPU). With the app above the usage is $10.15 to $30.15, so both cost $20.00 to $30.15",
    "memory_mb": 512,
    "storage_gb": 1,
    "backups": "daily, kept 6 days",
    "restore_days": 28,
    "region": "EU",
-   "note": "you switch the backups on; the archive takes bucket storage; you run the container",
+   "note": "backups and point-in-time restore need the $20 Pro plan; the archive takes bucket storage; you run the container",
    "sources": [
     {
      "url": "https://docs.railway.com/pricing/plans",
@@ -649,11 +650,19 @@
     {
      "url": "https://docs.railway.com/volumes/point-in-time-recovery",
      "text": "restore window of roughly 4 weeks"
+    },
+    {
+     "url": "https://docs.railway.com/ai/agent-database-tools",
+     "text": "Turning on point-in-time recovery requires the Pro plan"
+    },
+    {
+     "url": "https://docs.railway.com/pricing/plans",
+     "text": "Pro plan includes $20 of resource usage per month"
     }
    ],
-   "read": "2026-12-30",
-   "price_eur": 4.86,
-   "price_max_eur": 14.3
+   "read": "2026-12-31",
+   "price_eur": 18.87,
+   "price_max_eur": null
   },
   {
    "id": "clever-postgres",
